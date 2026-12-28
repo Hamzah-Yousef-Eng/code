@@ -5,15 +5,15 @@ using namespace std;
 void names() {
     string n1, n2, n3, n4, n5;
 
-    cout << "Enter n1: ";
+    cout <<"Enter n1: ";
     cin >> n1;
-    cout << "Enter n2: ";
+    cout <<"Enter n2: ";
     cin >> n2;
-    cout << "Enter n3: ";
+    cout <<"Enter n3: ";
     cin >> n3;
-    cout << "Enter n4: ";
+    cout <<"Enter n4: ";
     cin >> n4;
-    cout << "Enter n5: ";
+    cout <<"Enter n5: ";
     cin >> n5;
 
     cout << n1 << endl;
