@@ -21,7 +21,8 @@ cout<<endl;
 cout<<endl;
 sum+=salary[a];
 
-}
+                                                                        }
+
 int max1=0;  int min1=0;
 
 cout<<"The total salary\t"<<sum<<endl;
@@ -45,6 +46,6 @@ salary[4] = salary[4] - (salary[4] * 0.10);
 
  
 }
-
+//لم استخدم الذكاء الاصطناعي لحل التكليف بل ساعدني في فقرة واحدة لم تطبق بالشكل الكافي
 
 }
